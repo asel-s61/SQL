@@ -7,7 +7,12 @@ if (report.failed || !report.engine || report.passed !== report.tests.length) th
 let md = read('docs/technik.md').replace('# Technische Dokumentation: Fitnessstudio', '# Abgabefassung: Fitnessstudio – Kapitel 2.1–2.7');
 md = md.replace('## 2.2 Transformation', 'Persönliche Prüfung des Entwurfs: Datum: ____________________  Unterschrift: ____________________\n\n## 2.2 Transformation');
 for (const [marker,file] of [['SCHEMA','01_schema.sql'],['FIXTURES','02_testdaten.sql'],['QUERIES','03_abfragen.sql']]) {
-  md = md.replace(`<!-- SQL_${marker} -->`, '### Vollständiger SQL-Text: '+file+'\n\n```sql\n'+read(file).trim()+'\n```');
+  // A callback preserves PostgreSQL dollar quoting ($$); a replacement string
+  // would treat $$ as JavaScript's replacement escape and corrupt the SQL.
+  md = md.replace(`<!-- SQL_${marker} -->`, () => '### Vollständiger SQL-Text: '+file+'\n\n```sql\n'+read(file).trim()+'\n```');
+}
+for (const file of ['01_schema.sql','02_testdaten.sql','03_abfragen.sql']) {
+  if (!md.includes(read(file).trim())) throw new Error('SQL text was altered: '+file);
 }
 md += [
   '', '', '## 2.7 Zusicherung nach persönlicher Prüfung', '',
