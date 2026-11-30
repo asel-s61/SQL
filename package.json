@@ -1,0 +1,10 @@
+{
+  "name": "fitnessstudio-sql",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PostgreSQL-Modell und Integrationstests fuer ein Fitnessstudio",
+  "scripts": { "test": "node tests/run.cjs", "submission": "node tools/build-submission.cjs" },
+  "devDependencies": { "pg": "8.16.3" },
+  "optionalDependencies": { "@embedded-postgres/windows-x64": "17.7.0-beta.16" },
+  "engines": { "node": ">=20" }
+}

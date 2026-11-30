@@ -1,0 +1,571 @@
+{
+  "executed_at": "2026-11-30 21:55:34 Europe/Berlin",
+  "engine": "PostgreSQL 17.7 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit",
+  "tests": [
+    {
+      "name": "DDL installation",
+      "result": "PASS"
+    },
+    {
+      "name": "Fixture transaction commits",
+      "result": "PASS"
+    },
+    {
+      "name": "Exactly 5 rows in all 13 tables (65 total)",
+      "result": "PASS"
+    },
+    {
+      "name": "A01 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A02 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A03 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A04 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A05 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A06 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A07 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A08 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A09 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A10 expected result",
+      "result": "PASS"
+    },
+    {
+      "name": "A01 one row per contract, overlapping contracts allowed",
+      "result": "PASS"
+    },
+    {
+      "name": "A01 excludes not-yet-started and expired contracts",
+      "result": "PASS"
+    },
+    {
+      "name": "A02 optional e-mail remains NULL",
+      "result": "PASS"
+    },
+    {
+      "name": "A05 counts confirmed only and excludes a full appointment",
+      "result": "PASS"
+    },
+    {
+      "name": "A06 includes confirmed booking without check-in, excludes cancelled",
+      "result": "PASS"
+    },
+    {
+      "name": "A07 zero bookings => 0 booking rate and NULL attendance rate",
+      "result": "PASS"
+    },
+    {
+      "name": "A07 fractional rates use numeric division",
+      "result": "PASS"
+    },
+    {
+      "name": "A07 excludes unfinished appointment at evaluation time",
+      "result": "PASS"
+    },
+    {
+      "name": "A08 stored cancellations, reactivation removes cancellation count",
+      "result": "PASS"
+    },
+    {
+      "name": "A09 no qualification => all five trainers",
+      "result": "PASS"
+    },
+    {
+      "name": "A09 multi-qualification does not duplicate trainer",
+      "result": "PASS"
+    },
+    {
+      "name": "A10 excludes exactly touching interval boundaries",
+      "result": "PASS"
+    },
+    {
+      "name": "Positive primary key",
+      "result": "PASS"
+    },
+    {
+      "name": "Mandatory name",
+      "result": "PASS"
+    },
+    {
+      "name": "No empty name",
+      "result": "PASS"
+    },
+    {
+      "name": "Maximum name length",
+      "result": "PASS"
+    },
+    {
+      "name": "Maximum e-mail length",
+      "result": "PASS"
+    },
+    {
+      "name": "Unique tariff name",
+      "result": "PASS"
+    },
+    {
+      "name": "Nonnegative tariff amount",
+      "result": "PASS"
+    },
+    {
+      "name": "NaN amount forbidden",
+      "result": "PASS"
+    },
+    {
+      "name": "Positive contribution amount",
+      "result": "PASS"
+    },
+    {
+      "name": "Payment status domain",
+      "result": "PASS"
+    },
+    {
+      "name": "Contract end not before start",
+      "result": "PASS"
+    },
+    {
+      "name": "Finite dates only",
+      "result": "PASS"
+    },
+    {
+      "name": "Foreign key",
+      "result": "PASS"
+    },
+    {
+      "name": "Positive room capacity",
+      "result": "PASS"
+    },
+    {
+      "name": "Positive place limit",
+      "result": "PASS"
+    },
+    {
+      "name": "End after start",
+      "result": "PASS"
+    },
+    {
+      "name": "Booking status domain",
+      "result": "PASS"
+    },
+    {
+      "name": "Unique trainer qualification pair",
+      "result": "PASS"
+    },
+    {
+      "name": "Unique member/appointment pair",
+      "result": "PASS"
+    },
+    {
+      "name": "Pair stays unique after cancellation",
+      "result": "PASS"
+    },
+    {
+      "name": "First booking strictly before start",
+      "result": "PASS"
+    },
+    {
+      "name": "Booking without valid contract",
+      "result": "PASS"
+    },
+    {
+      "name": "Reactivation without valid contract",
+      "result": "PASS"
+    },
+    {
+      "name": "Capacity rejects second confirmation",
+      "result": "PASS"
+    },
+    {
+      "name": "Reactivation requires free place",
+      "result": "PASS"
+    },
+    {
+      "name": "Cancellation after start forbidden",
+      "result": "PASS"
+    },
+    {
+      "name": "Reactivation after start forbidden",
+      "result": "PASS"
+    },
+    {
+      "name": "First booking timestamp immutable",
+      "result": "PASS"
+    },
+    {
+      "name": "Booking pair immutable",
+      "result": "PASS"
+    },
+    {
+      "name": "Booking rows cannot be deleted/recreated",
+      "result": "PASS"
+    },
+    {
+      "name": "At most one check-in per booking",
+      "result": "PASS"
+    },
+    {
+      "name": "Check-in requires confirmed booking",
+      "result": "PASS"
+    },
+    {
+      "name": "Check-in before appointment rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Check-in at end rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Room reduction validates dependent appointments",
+      "result": "PASS"
+    },
+    {
+      "name": "Place-limit reduction validates existing bookings",
+      "result": "PASS"
+    },
+    {
+      "name": "Room replacement validates capacity",
+      "result": "PASS"
+    },
+    {
+      "name": "Trainer replacement validates qualification",
+      "result": "PASS"
+    },
+    {
+      "name": "Course qualification change validates appointments",
+      "result": "PASS"
+    },
+    {
+      "name": "Course replacement validates qualification",
+      "result": "PASS"
+    },
+    {
+      "name": "Qualification deletion validates appointments",
+      "result": "PASS"
+    },
+    {
+      "name": "Qualification reassignment validates appointments",
+      "result": "PASS"
+    },
+    {
+      "name": "Contract shortening validates existing bookings",
+      "result": "PASS"
+    },
+    {
+      "name": "Contract deletion validates existing bookings",
+      "result": "PASS"
+    },
+    {
+      "name": "Contract owner change validates bookings",
+      "result": "PASS"
+    },
+    {
+      "name": "Appointment date change validates contracts",
+      "result": "PASS"
+    },
+    {
+      "name": "Appointment time change validates check-ins",
+      "result": "PASS"
+    },
+    {
+      "name": "TRUNCATE bypass prohibited",
+      "result": "PASS"
+    },
+    {
+      "name": "READ COMMITTED writes rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "REPEATABLE READ writes rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Cancellation and reactivation keep same row and initial timestamp",
+      "result": "PASS"
+    },
+    {
+      "name": "Contract valid on both inclusive endpoints",
+      "result": "PASS"
+    },
+    {
+      "name": "Deleting redundant contract keeps booking valid",
+      "result": "PASS"
+    },
+    {
+      "name": "Zero tariff valid; existing contribution independent of tariff change",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent last-place bookings: exactly one commit",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent room reduction / limit increase: exactly one commit",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent contract shortening / booking: exactly one commit",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent qualification removal / assignment: exactly one commit",
+      "result": "PASS"
+    },
+    {
+      "name": "Baseline still exactly five rows per table after all tests",
+      "result": "PASS"
+    }
+  ],
+  "queries": {
+    "A01": [
+      {
+        "mitgliedsnummer": 1,
+        "vorname": "Ada",
+        "nachname": "Abel",
+        "vertragsnummer": 1,
+        "tarif": "Basis",
+        "beginn": "2026-01-01",
+        "ende": null
+      },
+      {
+        "mitgliedsnummer": 2,
+        "vorname": "Ben",
+        "nachname": "Berg",
+        "vertragsnummer": 2,
+        "tarif": "Vormittag",
+        "beginn": "2026-01-01",
+        "ende": null
+      },
+      {
+        "mitgliedsnummer": 3,
+        "vorname": "Cora",
+        "nachname": "Claus",
+        "vertragsnummer": 3,
+        "tarif": "Flex",
+        "beginn": "2026-01-01",
+        "ende": "2026-04-01"
+      },
+      {
+        "mitgliedsnummer": 4,
+        "vorname": "Dino",
+        "nachname": "Dorn",
+        "vertragsnummer": 4,
+        "tarif": "Premium",
+        "beginn": "2026-01-01",
+        "ende": "2026-04-30"
+      },
+      {
+        "mitgliedsnummer": 5,
+        "vorname": "Eva",
+        "nachname": "Eck",
+        "vertragsnummer": 5,
+        "tarif": "Probe",
+        "beginn": "2026-01-01",
+        "ende": "2026-05-01"
+      }
+    ],
+    "A02": [
+      {
+        "vertragsnummer": 3,
+        "mitgliedsnummer": 3,
+        "vorname": "Cora",
+        "nachname": "Claus",
+        "email": "cora@example.invalid",
+        "tarif": "Flex",
+        "ende": "2026-04-01"
+      },
+      {
+        "vertragsnummer": 4,
+        "mitgliedsnummer": 4,
+        "vorname": "Dino",
+        "nachname": "Dorn",
+        "email": null,
+        "tarif": "Premium",
+        "ende": "2026-04-30"
+      }
+    ],
+    "A03": [
+      {
+        "beitragsnummer": 1,
+        "vertragsnummer": 1,
+        "mitgliedsnummer": 1,
+        "vorname": "Ada",
+        "nachname": "Abel",
+        "faelligkeit": "2026-03-01",
+        "betrag": "50.00"
+      },
+      {
+        "beitragsnummer": 2,
+        "vertragsnummer": 2,
+        "mitgliedsnummer": 2,
+        "vorname": "Ben",
+        "nachname": "Berg",
+        "faelligkeit": "2026-03-15",
+        "betrag": "30.00"
+      }
+    ],
+    "A04": [
+      {
+        "mitgliedsnummer": 1,
+        "vorname": "Ada",
+        "nachname": "Abel",
+        "anzahl": "2",
+        "summe": "100.00"
+      },
+      {
+        "mitgliedsnummer": 2,
+        "vorname": "Ben",
+        "nachname": "Berg",
+        "anzahl": "1",
+        "summe": "30.00"
+      }
+    ],
+    "A05": [
+      {
+        "terminnummer": 3,
+        "kurs": "Cycling",
+        "kategorie": "Ausdauer",
+        "beginn": "2099-01-10 10:00:00",
+        "raum": "Radraum",
+        "platzlimit": 1,
+        "bestaetigte_buchungen": "0",
+        "freie_plaetze": "1"
+      },
+      {
+        "terminnummer": 4,
+        "kurs": "Pilates",
+        "kategorie": "Beweglichkeit",
+        "beginn": "2099-01-11 10:00:00",
+        "raum": "Studio C",
+        "platzlimit": 2,
+        "bestaetigte_buchungen": "0",
+        "freie_plaetze": "2"
+      },
+      {
+        "terminnummer": 5,
+        "kurs": "Mobilisation",
+        "kategorie": "Gesundheit",
+        "beginn": "2099-01-12 10:00:00",
+        "raum": "Studio A",
+        "platzlimit": 3,
+        "bestaetigte_buchungen": "0",
+        "freie_plaetze": "3"
+      }
+    ],
+    "A06": [
+      {
+        "buchungsnummer": 1,
+        "mitgliedsnummer": 1,
+        "vorname": "Ada",
+        "nachname": "Abel",
+        "check_in": "2026-03-10 10:00:00"
+      },
+      {
+        "buchungsnummer": 2,
+        "mitgliedsnummer": 2,
+        "vorname": "Ben",
+        "nachname": "Berg",
+        "check_in": "2026-03-10 10:05:00"
+      },
+      {
+        "buchungsnummer": 3,
+        "mitgliedsnummer": 3,
+        "vorname": "Cora",
+        "nachname": "Claus",
+        "check_in": "2026-03-10 10:10:00"
+      }
+    ],
+    "A07": [
+      {
+        "kurs": "Yoga",
+        "beginn": "2026-03-10 10:00:00",
+        "platzlimit": 3,
+        "bestaetigte_buchungen": "3",
+        "check_ins": "3",
+        "buchungsquote": "1.00000000000000000000",
+        "teilnahmequote": "1.00000000000000000000"
+      },
+      {
+        "kurs": "Kraftzirkel",
+        "beginn": "2026-03-11 10:00:00",
+        "platzlimit": 2,
+        "bestaetigte_buchungen": "2",
+        "check_ins": "2",
+        "buchungsquote": "1.00000000000000000000",
+        "teilnahmequote": "1.00000000000000000000"
+      }
+    ],
+    "A08": [
+      {
+        "kursnummer": 1,
+        "kurs": "Yoga",
+        "stornierungen": "0"
+      },
+      {
+        "kursnummer": 2,
+        "kurs": "Kraftzirkel",
+        "stornierungen": "0"
+      },
+      {
+        "kursnummer": 3,
+        "kurs": "Cycling",
+        "stornierungen": "0"
+      },
+      {
+        "kursnummer": 4,
+        "kurs": "Pilates",
+        "stornierungen": "0"
+      },
+      {
+        "kursnummer": 5,
+        "kurs": "Mobilisation",
+        "stornierungen": "0"
+      }
+    ],
+    "A09": [
+      {
+        "personalnummer": 1,
+        "vorname": "Fia",
+        "nachname": "Feld",
+        "geforderte_qualifikation": "Yoga-Lizenz"
+      }
+    ],
+    "A10": [
+      {
+        "raum": "Studio A",
+        "terminnummer": 5,
+        "kurs": "Mobilisation",
+        "beginn": "2099-01-12 10:00:00",
+        "ende": "2099-01-12 11:00:00",
+        "trainingsperson_vorname": "Jana",
+        "trainingsperson_nachname": "Jung"
+      }
+    ]
+  },
+  "races": 4,
+  "passed": 84,
+  "failed": 0
+}
